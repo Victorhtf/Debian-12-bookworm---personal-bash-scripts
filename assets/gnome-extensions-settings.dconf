@@ -51,7 +51,9 @@ pipeline='pipeline_migrated_dynamic_blur'
 
 [caffeine]
 cli-toggle=false
+countdown-timer=900
 indicator-position-max=3
+user-enabled=false
 
 [clipboard-indicator]
 history-size=300
@@ -165,7 +167,7 @@ version=2
 
 [quick-settings-tweaks]
 datemenu-disable-menu=false
-datemenu-hide-left-box=true
+datemenu-hide-left-box=false
 dnd-quick-toggle-indicator-position='date-menu'
 media-contorl-show-pause-button=true
 media-enabled=true
