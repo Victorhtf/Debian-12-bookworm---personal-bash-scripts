@@ -1,0 +1,8 @@
+# Apps do pacote Craft instalados como .deb (formato: pacote  repo-no-github)
+# Instalados por setup_craft_apps() no Setup_Debian.sh. Depois disso, o
+# ArtCraft Launcher cuida das atualizacoes (formato preferido: .deb).
+artcraft-launcher  storytold/craft-launcher
+gridcraft          storytold/gridcraft
+pdfcraft           storytold/pdfcraft
+vectorcraft        storytold/vectorcraft
+wordcraft          storytold/wordcraft
